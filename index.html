@@ -1,128 +1,147 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CineXDR Player: credits and licences</title><meta name="description" content="Open-source software, licences and trademarks of CineXDR Player">
+<title>CineXDR Player: HDR video player for Windows 11</title>
+<meta name="description" content="A video and music player for Windows 11 that inspects every file and picks the engine that suits it.">
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="site.css">
 <style>
-:root{color-scheme:dark}body{margin:0;background:#08131f;color:#e3ebf5;font:16px/1.6 "Segoe UI",system-ui,sans-serif}main{max-width:820px;margin:auto;padding:48px 16px 80px}
-h1{font-size:2rem;margin:0 0 8px}h2{margin:40px 0 8px;font-size:1.25rem}a{color:#b79bff}p{margin:8px 0}.wide{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid #20364c;vertical-align:top}code{color:#aabcd0}
-.get{display:inline-block;margin:12px 0;padding:10px 18px;border-radius:10px;background:#6431e0;color:#fff;text-decoration:none}summary{cursor:pointer;padding:8px 0}
-</style></head><body><main>
-<h1>Credits and licences</h1><p>CineXDR Player uses free software. Thank you to everyone who writes it.</p>
-<h2>FFmpeg and mpv</h2>
-<p>This software uses libraries from the <a href="https://ffmpeg.org">FFmpeg</a> project under the <a href="licences/FFmpeg-LGPL-3.0.txt">LGPL version 3 or later</a> (which refers to the <a href="licences/GPL-3.0.txt">GPL version 3</a>). &copy; the FFmpeg developers.</p>
-<p>It uses the <a href="https://mpv.io">mpv</a> library under the <a href="licences/mpv-LGPL-2.1.txt">LGPL version 2.1 or later</a>. &copy; the mpv, MPlayer and mplayer2 developers.</p>
-<p>CineXDR Player does not own FFmpeg or mpv. Both are separate, unchanged DLLs. You may replace them with your own compatible builds, and you may reverse engineer the program to debug such changes.</p>
-<a class="get" href="https://github.com/CineXDR-Player/cinexdr-player.github.io/releases">Download the source code</a>
-<details><summary>Libraries inside these DLLs (95)</summary><p><a href="licences/FFmpeg-and-mpv-libraries.txt">All their licence texts</a>. The list comes from the public build scripts and can name a library needed only while building.</p><div class="wide"><table><tr><th>Library</th><th>Source</th><th>Version</th></tr>
-<tr><td>amf</td><td><a href="https://github.com/GPUOpen-LibrariesAndSDKs/AMF">source</a></td><td><code>57ee0cfb0e</code></td></tr>
-<tr><td>aom</td><td><a href="https://aomedia.googlesource.com/aom">source</a></td><td><code>9ace39e02a</code></td></tr>
-<tr><td>brotli</td><td><a href="https://github.com/google/brotli">source</a></td><td><code>2e2bcf17ae</code></td></tr>
-<tr><td>cairo</td><td><a href="https://gitlab.freedesktop.org/cairo/cairo">source</a></td><td><code>74755964ed</code></td></tr>
-<tr><td>chromaprint</td><td><a href="https://github.com/acoustid/chromaprint">source</a></td><td><code>3b38c10002</code></td></tr>
-<tr><td>cppwinrt</td><td><a href="https://github.com/microsoft/cppwinrt">source</a></td><td><code>2.0.250303.1</code></td></tr>
-<tr><td>dav1d</td><td><a href="https://code.videolan.org/videolan/dav1d">source</a></td><td><code>b8b2d726b4</code></td></tr>
-<tr><td>ffnvcodec</td><td><a href="https://github.com/FFmpeg/nv-codec-headers">source</a></td><td><code>f2053071ea</code></td></tr>
-<tr><td>fontconfig</td><td><a href="https://gitlab.freedesktop.org/fontconfig/fontconfig">source</a></td><td><code>b25ffeabd1</code></td></tr>
-<tr><td>freetype</td><td><a href="https://gitlab.freedesktop.org/freetype/freetype">source</a></td><td><code>4ba7c3d82a</code></td></tr>
-<tr><td>fribidi</td><td><a href="https://github.com/fribidi/fribidi">source</a></td><td><code>d2f3e1f494</code></td></tr>
-<tr><td>glib</td><td><a href="https://github.com/GNOME/glib">source</a></td><td><code>50b938a3e8</code></td></tr>
-<tr><td>gme</td><td><a href="https://github.com/libgme/game-music-emu">source</a></td><td><code>f68963b1de</code></td></tr>
-<tr><td>gmp</td><td><a href="https://github.com/BtbN/gmplib">source</a></td><td><code>5c3e9a9d52</code></td></tr>
-<tr><td>harfbuzz</td><td><a href="https://github.com/harfbuzz/harfbuzz">source</a></td><td><code>75d8ac5d23</code></td></tr>
-<tr><td>kvazaar</td><td><a href="https://github.com/ultravideo/kvazaar">source</a></td><td><code>1f11f9ae33</code></td></tr>
-<tr><td>lcevcdec</td><td><a href="https://github.com/v-novaltd/LCEVCdec">source</a></td><td><code>741fb7c869</code></td></tr>
-<tr><td>lcms2</td><td><a href="https://github.com/mm2/Little-CMS">source</a></td><td><code>1112313b37</code></td></tr>
-<tr><td>libarchive</td><td><a href="https://github.com/libarchive/libarchive">source</a></td><td><code>HEAD</code></td></tr>
-<tr><td>libaribb24</td><td><a href="https://github.com/nkoriyama/aribb24">source</a></td><td><code>5e9be272f9</code></td></tr>
-<tr><td>libaribcaption</td><td><a href="https://github.com/xqq/libaribcaption">source</a></td><td><code>37dde0f326</code></td></tr>
-<tr><td>libass</td><td><a href="https://github.com/libass/libass">source</a></td><td><code>f61db567e6</code></td></tr>
-<tr><td>libbluray</td><td><a href="https://code.videolan.org/videolan/libbluray">source</a></td><td><code>f33a738fd7</code></td></tr>
-<tr><td>libcurl</td><td><a href="https://github.com/curl/curl">source</a></td><td><code>bc677a8f16</code></td></tr>
-<tr><td>libffi</td><td><a href="https://github.com/libffi/libffi">source</a></td><td><code>bc55386736</code></td></tr>
-<tr><td>libiconv</td><td><a href="https://git.savannah.gnu.org/git/libiconv">source</a></td><td><code>b5a1735e02</code></td></tr>
-<tr><td>libjxl</td><td><a href="https://github.com/libjxl/libjxl">source</a></td><td><code>e47d2a2b5b</code></td></tr>
-<tr><td>libmp3lame</td><td><a href="https://svn.code.sf.net/p/lame/svn/trunk/lame">source</a></td><td><code>7113</code></td></tr>
-<tr><td>libogg</td><td><a href="https://github.com/xiph/ogg">source</a></td><td><code>06a5e0262c</code></td></tr>
-<tr><td>libopus</td><td><a href="https://github.com/xiph/opus">source</a></td><td><code>a8b2545eec</code></td></tr>
-<tr><td>libplacebo</td><td><a href="https://code.videolan.org/videolan/libplacebo">source</a></td><td><code>275f7dea27</code></td></tr>
-<tr><td>libpng</td><td><a href="https://github.com/glennrp/libpng">source</a></td><td><code>0b0876829d</code></td></tr>
-<tr><td>libpsl</td><td><a href="https://github.com/rockdaboot/libpsl">source</a></td><td><code>620d51d133</code></td></tr>
-<tr><td>librist</td><td><a href="https://code.videolan.org/rist/librist">source</a></td><td><code>47ad5513d1</code></td></tr>
-<tr><td>librsvg</td><td><a href="https://github.com/GNOME/librsvg">source</a></td><td><code>0c074d0a25</code></td></tr>
-<tr><td>libsamplerate</td><td><a href="https://github.com/libsndfile/libsamplerate">source</a></td><td><code>0844c208f6</code></td></tr>
-<tr><td>libsixel</td><td><a href="https://github.com/saitoha/libsixel">source</a></td><td><code>HEAD</code></td></tr>
-<tr><td>libssh</td><td><a href="https://gitlab.com/libssh/libssh-mirror">source</a></td><td><code>9de02f3d01</code></td></tr>
-<tr><td>libtheora</td><td><a href="https://github.com/xiph/theora">source</a></td><td><code>28fd5ec77f</code></td></tr>
-<tr><td>libudfread</td><td><a href="https://code.videolan.org/videolan/libudfread">source</a></td><td><code>b0bc6957e7</code></td></tr>
-<tr><td>libunibreak</td><td><a href="https://github.com/adah1972/libunibreak">source</a></td><td><code>f8172fe771</code></td></tr>
-<tr><td>libva</td><td><a href="https://github.com/intel/libva">source</a></td><td><code>f052e984e0</code></td></tr>
-<tr><td>libvorbis</td><td><a href="https://github.com/xiph/vorbis">source</a></td><td><code>1b75110b5a</code></td></tr>
-<tr><td>libvpx</td><td><a href="https://chromium.googlesource.com/webm/libvpx">source</a></td><td><code>900b2a52b6</code></td></tr>
-<tr><td>libwebp</td><td><a href="https://chromium.googlesource.com/webm/libwebp">source</a></td><td><code>1844042d1c</code></td></tr>
-<tr><td>libxml2</td><td><a href="https://github.com/GNOME/libxml2">source</a></td><td><code>c79c9612fc</code></td></tr>
-<tr><td>libzmq</td><td><a href="https://github.com/zeromq/libzmq">source</a></td><td><code>4649337021</code></td></tr>
-<tr><td>lilv</td><td><a href="https://github.com/lv2/lilv">source</a></td><td><code>4b8f30055f</code></td></tr>
-<tr><td>LuaJIT</td><td><a href="https://github.com/LuaJIT/LuaJIT">source</a></td><td><code>v2.1</code></td></tr>
-<tr><td>lv2</td><td><a href="https://github.com/lv2/lv2">source</a></td><td><code>3c57dae600</code></td></tr>
-<tr><td>mbedtls</td><td><a href="https://github.com/ARMmbed/mbedtls">source</a></td><td><code>v4.2.0</code></td></tr>
-<tr><td>mingw</td><td><a href="https://git.code.sf.net/p/mingw-w64/mingw-w64">source</a></td><td><code>7213d719fe</code></td></tr>
-<tr><td>mujs</td><td><a href="https://github.com/ccxvii/mujs">source</a></td><td><code>HEAD</code></td></tr>
-<tr><td>nghttp2</td><td><a href="https://github.com/nghttp2/nghttp2">source</a></td><td><code>3baf9561e0</code></td></tr>
-<tr><td>nghttp3</td><td><a href="https://github.com/ngtcp2/nghttp3">source</a></td><td><code>ac11a456eb</code></td></tr>
-<tr><td>ngtcp2</td><td><a href="https://github.com/ngtcp2/ngtcp2">source</a></td><td><code>20da63db12</code></td></tr>
-<tr><td>onevpl</td><td><a href="https://github.com/intel/libvpl">source</a></td><td><code>674d015bcb</code></td></tr>
-<tr><td>openal</td><td><a href="https://github.com/kcat/openal-soft">source</a></td><td><code>4a52288b77</code></td></tr>
-<tr><td>openapv</td><td><a href="https://github.com/AcademySoftwareFoundation/openapv">source</a></td><td><code>b4ff69856b</code></td></tr>
-<tr><td>opencl</td><td><a href="https://github.com/KhronosGroup/OpenCL-Headers">source</a></td><td><code>82f60316cc</code></td></tr>
-<tr><td>opencore-amr</td><td><a href="https://git.code.sf.net/p/opencore-amr/code">source</a></td><td><code>7dba8c3223</code></td></tr>
-<tr><td>openh264</td><td><a href="https://github.com/cisco/openh264">source</a></td><td><code>1bca62311e</code></td></tr>
-<tr><td>openjpeg</td><td><a href="https://github.com/uclouvain/openjpeg">source</a></td><td><code>8314119b06</code></td></tr>
-<tr><td>openmpt</td><td><a href="https://github.com/OpenMPT/openmpt">source</a></td><td><code>3ee3c8000b</code></td></tr>
-<tr><td>openssl</td><td><a href="https://github.com/openssl/openssl">source</a></td><td><code>openssl-3.6.5</code></td></tr>
-<tr><td>pango</td><td><a href="https://github.com/GNOME/pango">source</a></td><td><code>68e981d243</code></td></tr>
-<tr><td>pcre2</td><td><a href="https://github.com/PCRE2Project/pcre2">source</a></td><td><code>be940c4eae</code></td></tr>
-<tr><td>pixman</td><td><a href="https://gitlab.freedesktop.org/pixman/pixman">source</a></td><td><code>e7fd44140f</code></td></tr>
-<tr><td>rav1e</td><td><a href="https://github.com/xiph/rav1e">source</a></td><td><code>31435de9d7</code></td></tr>
-<tr><td>sdl</td><td><a href="https://github.com/libsdl-org/SDL">source</a></td><td><code>8acf7cfc0f</code></td></tr>
-<tr><td>serd</td><td><a href="https://github.com/drobilla/serd">source</a></td><td><code>b621b0bc79</code></td></tr>
-<tr><td>shaderc</td><td><a href="https://github.com/google/shaderc">source</a></td><td><code>2737994b55</code></td></tr>
-<tr><td>snappy</td><td><a href="https://github.com/google/snappy">source</a></td><td><code>9466064593</code></td></tr>
-<tr><td>sord</td><td><a href="https://github.com/drobilla/sord">source</a></td><td><code>4b5232bb91</code></td></tr>
-<tr><td>soxr</td><td><a href="https://git.code.sf.net/p/soxr/code">source</a></td><td><code>945b592b70</code></td></tr>
-<tr><td>spirv-cross</td><td><a href="https://github.com/KhronosGroup/SPIRV-Cross">source</a></td><td><code>300681bbcb</code></td></tr>
-<tr><td>spirv-headers</td><td><a href="https://github.com/KhronosGroup/SPIRV-Headers">source</a></td><td><code>fbf86836a9</code></td></tr>
-<tr><td>sratom</td><td><a href="https://github.com/lv2/sratom">source</a></td><td><code>9e8ee84eed</code></td></tr>
-<tr><td>srt</td><td><a href="https://github.com/Haivision/srt">source</a></td><td><code>9f2390232a</code></td></tr>
-<tr><td>subrandr</td><td><a href="https://github.com/afishhh/subrandr">source</a></td><td><code>HEAD</code></td></tr>
-<tr><td>svtav1</td><td><a href="https://github.com/AOMediaCodec/SVT-AV1">source</a></td><td><code>ad11d76a6c</code></td></tr>
-<tr><td>twolame</td><td><a href="https://github.com/njh/twolame">source</a></td><td><code>6fced852d4</code></td></tr>
-<tr><td>uavs3d</td><td><a href="https://github.com/uavs3/uavs3d">source</a></td><td><code>0e20d2c291</code></td></tr>
-<tr><td>uchardet</td><td><a href="https://gitlab.freedesktop.org/uchardet/uchardet">source</a></td><td><code>v0.0.8</code></td></tr>
-<tr><td>vapoursynth</td><td><a href="https://github.com/vapoursynth/vapoursynth">source</a></td><td><code>R81</code></td></tr>
-<tr><td>vmaf</td><td><a href="https://github.com/Netflix/vmaf">source</a></td><td><code>f712fa7564</code></td></tr>
-<tr><td>vulkan-headers</td><td><a href="https://github.com/KhronosGroup/Vulkan-Headers">source</a></td><td><code>v1.4.366</code></td></tr>
-<tr><td>vulkan-loader</td><td><a href="https://github.com/BtbN/Vulkan-Shim-Loader">source</a></td><td><code>65b3936528</code></td></tr>
-<tr><td>vvenc</td><td><a href="https://github.com/fraunhoferhhi/vvenc">source</a></td><td><code>0e7508b811</code></td></tr>
-<tr><td>xxhash</td><td><a href="https://github.com/Cyan4973/xxHash">source</a></td><td><code>61fd0fece2</code></td></tr>
-<tr><td>xz</td><td><a href="https://github.com/tukaani-project/xz">source</a></td><td><code>299eb5c3f5</code></td></tr>
-<tr><td>zimg</td><td><a href="https://github.com/sekrit-twc/zimg">source</a></td><td><code>67e0603271</code></td></tr>
-<tr><td>zix</td><td><a href="https://github.com/drobilla/zix">source</a></td><td><code>17d632393f</code></td></tr>
-<tr><td>zlib</td><td><a href="https://github.com/madler/zlib">source</a></td><td><code>9d314c341b</code></td></tr>
-<tr><td>zstd</td><td><a href="https://github.com/facebook/zstd">source</a></td><td><code>49cf51799e</code></td></tr>
-</table></div></details>
-<h2>Other libraries</h2><div class="wide"><table>
-<tr><td>LibTrueHD</td><td>&copy; Quick104, &copy; Vincent Herbst</td><td><a href="licences/LibTrueHD-MIT.txt">MIT</a>, <a href="licences/LibTrueHD-NOTICE.txt">notice</a></td></tr>
-<tr><td>truehdd, oamd</td><td>&copy; Rainbaby and the truehdd contributors</td><td><a href="licences/truehdd-Apache-2.0.txt">Apache 2.0</a></td></tr>
-<tr><td>.NET, WPF, ASP.NET Core</td><td>&copy; .NET Foundation and Contributors</td><td><a href="licences/dotnet-MIT.txt">MIT</a>, <a href="licences/dotnet-third-party.txt">notices</a>, <a href="licences/aspnetcore-third-party.txt">ASP.NET Core notices</a></td></tr>
-<tr><td>WebView2</td><td>&copy; Microsoft Corporation</td><td><a href="licences/WebView2.txt">licence</a></td></tr>
-<tr><td>C#/WinRT</td><td>&copy; Microsoft Corporation</td><td><a href="licences/CsWinRT.txt">licence</a></td></tr>
-<tr><td>Vortice.Windows, Vortice.Mathematics</td><td>&copy; Amer Koleci and Contributors</td><td><a href="licences/Vortice.Windows.txt">MIT</a>, <a href="licences/Vortice.Mathematics.txt">MIT</a></td></tr>
-<tr><td>SharpGen</td><td>&copy; Alexandre Mutel, &copy; Jeremy Koritzinsky</td><td><a href="licences/SharpGen.txt">MIT</a></td></tr>
-<tr><td>FFmpeg.AutoGen</td><td>&copy; Ruslan Balanukhin (Rationale One)</td><td><a href="licences/FFmpeg.AutoGen.txt">MIT</a></td></tr>
-<tr><td>SSH.NET</td><td>&copy; Renci</td><td><a href="licences/SSH.NET.txt">MIT</a></td></tr>
-<tr><td>BouncyCastle</td><td>&copy; The Legion of the Bouncy Castle Inc.</td><td><a href="licences/BouncyCastle.txt">MIT</a></td></tr>
-</table></div>
-<h2>Picture and data</h2><p>Forest photograph from Unsplash, under the <a href="https://unsplash.com/license">Unsplash License</a>. Optional film titles and posters for network folders: <a href="https://www.omdbapi.com">OMDb API</a>.</p>
-<h2>Trademarks</h2><p>Dolby, Dolby Vision, Dolby Atmos and Dolby TrueHD are trademarks of Dolby Laboratories. CineXDR Player is not affiliated with or endorsed by Dolby.</p>
-<p>FFmpeg is a trademark of Fabrice Bellard. Windows and Microsoft Edge are trademarks of Microsoft. HDR10+, Jellyfin, Emby, Plex, Navidrome, Telegram and all other names belong to their owners. CineXDR Player is not affiliated with them.</p>
-<p><a href="privacy/">Privacy policy</a></p>
-</main></body></html>
+.hero{padding-block:64px 72px}
+.hero .lead{margin-top:20px;max-width:60ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:22px 0 0;color:var(--soft);padding:0;list-style:none}
+.facts b{color:var(--ink);font-weight:600}
+.scope{margin-top:48px;background:var(--raised);border-radius:14px;padding:24px}
+.scopehead{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:end;justify-content:space-between;margin-bottom:16px}
+.scopehead h2{font-size:1.35rem}
+.scopehead p{color:var(--soft);font-size:.95rem;margin-top:6px;max-width:52ch}
+.read{display:flex;gap:32px}
+.read div{min-width:112px}
+.read span{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:.86rem;white-space:nowrap}
+.read i{width:16px;height:3px;border-radius:2px}
+.read strong{display:block;font:600 1.7rem/1.25 var(--display);white-space:nowrap}
+.read small{font-size:.9rem;color:var(--soft);font-weight:400}
+#plot{display:block;width:100%;height:auto;touch-action:pan-y}
+#plot text{fill:var(--soft);font:13px var(--text)}
+#plot .name{fill:var(--ink);font-weight:600;stroke:var(--raised);stroke-width:5px;paint-order:stroke;pointer-events:none}
+.dial{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;color:var(--soft);font-size:.92rem;margin-top:6px}
+.dial input{width:100%;accent-color:var(--red);height:28px}
+.scope td,.scope th{padding-block:8px;font-variant-numeric:tabular-nums}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 32px;border:0;padding:0}
+.pick legend{color:var(--soft);padding:0;margin-bottom:10px}
+.pick label{cursor:pointer;position:relative}
+.pick input{position:absolute;opacity:0}
+.pick span{display:block;padding:10px 16px;border:1px solid #433b47;border-radius:8px;color:var(--soft)}
+.pick span:hover{color:var(--ink)}
+.pick input:checked+span{background:var(--ink);border-color:var(--ink);color:#17141a;font-weight:600}
+.pick input:focus-visible+span{outline:2px solid #ff8494;outline-offset:3px}
+.path{display:grid;grid-template-columns:minmax(150px,.8fr) 32px minmax(170px,1fr) 32px minmax(300px,1.9fr) 32px minmax(160px,.9fr);align-items:center}
+.node{background:var(--raised);border-radius:10px;padding:16px 18px}
+.node p,.eng p{color:var(--soft);font-size:.9rem;margin-top:4px}
+.wire{height:2px;background:var(--red)}
+.engs{display:grid;gap:8px}
+.eng{display:grid;grid-template-columns:1fr auto;gap:0 16px;align-items:center;background:var(--raised);border-radius:10px;padding:14px 18px;border:1px solid transparent;transition:background .2s,border-color .2s}
+.eng output{grid-column:2;grid-row:1/3;color:var(--soft);font-size:.9rem;white-space:nowrap}
+.eng.on{border-color:var(--red);background:#2a151d}
+.eng.on output{color:var(--ink);font-weight:600}
+.why{margin-top:24px;min-height:3.2em}
+.spec th{width:210px}
+.shot{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:center}
+.two .lead{margin:16px 0 20px}
+.two p+p{margin-top:8px}
+@media(max-width:940px){.path{grid-template-columns:1fr}.wire{width:2px;height:24px;margin-left:28px}.two{grid-template-columns:1fr;gap:32px}}
+@media(max-width:560px){.scope{padding:16px;margin-inline:-12px}.read{gap:18px}.read strong{font-size:1.3rem}.read div{min-width:0}.spec tr{display:block;padding-block:12px;border-bottom:1px solid var(--line)}.spec th,.spec td{display:block;border:0;padding:0;width:auto}.dial{grid-template-columns:1fr;gap:0}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="./"><img src="img/icon.png" alt="">CineXDR Player</a><nav aria-label="Main"><a href="#engines">Engines</a><a href="#specifications">Specifications</a><a href="credits/">Licences</a><a href="privacy/">Privacy</a></nav></div></header>
+<main id="main">
+<div class="wrap hero">
+<h1>It reads the signal first.<br>Then it picks the engine.</h1>
+<p class="lead">CineXDR Player is a video and music player for Windows 11. It inspects the codec, the HDR format and the audio of every file, then starts the engine that suits the file and your PC.</p>
+<ul class="facts"><li>Version <b>2.5</b></li><li>Windows 11, <b>64-bit</b></li><li><b>47</b> interface languages</li><li><b>No</b> account, ads or usage tracking</li></ul>
+<div class="scope">
+<div class="scopehead"><div><h2>What a 10-bit number means in light</h2><p>HDR10 stores brightness on the PQ curve (SMPTE ST 2084). Move across it to compare the same number in SDR.</p></div>
+<div class="read"><div><span>10-bit code</span><strong id="rc"></strong></div><div><span><i style="background:var(--red)"></i>HDR10</span><strong id="rp"></strong></div><div><span><i style="background:var(--blue)"></i>SDR</span><strong id="rs"></strong></div></div></div>
+<svg id="plot" role="img" aria-label="Line chart. The PQ curve of HDR10 rises to 10,000 nits at code 940. The SDR curve ends at 100 nits."></svg>
+<label class="dial"><span>Code value</span><input id="code" type="range" min="64" max="940" value="723"></label>
+<details><summary>Show the values as a table</summary><div class="wide"><table><thead><tr><th scope="col">10-bit code</th><th scope="col">HDR10, PQ</th><th scope="col">SDR, 100-nit reference</th></tr></thead><tbody id="rows"></tbody></table></div></details>
+</div>
+</div>
+
+<section id="engines"><div class="wrap">
+<h2>Three engines, one player</h2>
+<p class="lead" style="margin-top:14px">On Auto, CineXDR starts with the engine most likely to play the file well and moves to the next one if it cannot. You can also choose an engine yourself.</p>
+<fieldset class="pick"><legend>Choose a file to see the usual order</legend>
+<label><input type="radio" name="k" value="0" checked><span>HDR10, HEVC</span></label>
+<label><input type="radio" name="k" value="1"><span>Dolby Vision Profile 5</span></label>
+<label><input type="radio" name="k" value="2"><span>Dolby Vision Profile 8</span></label>
+<label><input type="radio" name="k" value="3"><span>SDR, H.264</span></label>
+<label><input type="radio" name="k" value="4"><span>Other formats</span></label></fieldset>
+<div class="path">
+<div class="node"><h3>Source</h3><p>A file, a link, a media server or a network folder</p></div><div class="wire"></div>
+<div class="node"><h3>Inspect</h3><p>Container, codec, HDR metadata, audio tracks, and what this PC can decode</p></div><div class="wire"></div>
+<div class="engs">
+<div class="eng"><h3>CineXDR HDR Engine</h3><p>Dolby Vision, HDR and SDR</p><output></output></div>
+<div class="eng"><h3>CineXDR System Engine</h3><p>Uses the video support of Windows</p><output></output></div>
+<div class="eng"><h3>mpv</h3><p>Plays most formats, also on the CPU</p><output></output></div></div><div class="wire"></div>
+<div class="node"><h3>Output</h3><p>Your display, speakers, headphones or receiver</p></div>
+</div>
+<p class="why" id="why" aria-live="polite"></p>
+</div></section>
+
+<section id="specifications"><div class="wrap">
+<h2>Specifications</h2>
+<table class="spec" style="margin-top:24px"><tbody>
+<tr><th scope="row">Containers</th><td>MKV, MP4, TS, M2TS, WebM and many others</td></tr>
+<tr><th scope="row">HDR output</th><td>HDR10 and Dolby Vision, on displays and PCs that support them. Without HDR support, the picture is converted for a normal display.</td></tr>
+<tr><th scope="row">Audio output</th><td>Decoded PCM, or Dolby Atmos objects to Windows spatial sound. Beta: HDMI passthrough to a receiver.</td></tr>
+<tr><th scope="row">Media servers</th><td>Jellyfin. Beta: Emby, Plex, DLNA.</td></tr>
+<tr><th scope="row">Network folders</th><td>WebDAV. Beta: SMB, FTP, SFTP.</td></tr>
+<tr><th scope="row">Remote control</th><td>A phone or tablet in its browser, or the CineXDR Android app. Local network only, and off until you turn it on.</td></tr>
+<tr><th scope="row">Built with</th><td>.NET 8, Direct3D 11, Media Foundation, WASAPI, FFmpeg, mpv, WebView2</td></tr>
+<tr><th scope="row">Needs</th><td>64-bit Windows 11. HEVC and Dolby Vision can need the free or paid extensions from the Microsoft Store.</td></tr>
+</tbody></table>
+<p style="margin-top:20px;color:var(--soft)">Beta means it has had less testing.</p>
+</div></section>
+
+<section><div class="wrap two">
+<div><h2>What you play stays with you</h2><p class="lead">The publisher receives no data from the app. What it remembers stays on your PC, and it connects only to the servers, websites and services you use in it.</p>
+<p><a href="privacy/">Read the privacy policy</a></p><p><a href="credits/">See the open-source licences</a></p><p><a href="https://github.com/CineXDR-Player/cinexdr-player.github.io/issues">Ask a question on GitHub</a></p></div>
+<img class="shot" src="img/home.png" width="1600" height="900" loading="lazy" alt="Home page of CineXDR Player with cards for media servers, music, video, network folders and the browser">
+</div></section>
+</main>
+<footer><div class="wrap"><p>Dolby, Dolby Vision, Dolby Atmos and Dolby TrueHD are trademarks of Dolby Laboratories. Windows is a trademark of Microsoft. CineXDR Player is not affiliated with or endorsed by them. Other names belong to their owners.</p><p>The app comes without films, music, channels or links. Please play only what you have the right to use.</p></div></footer>
+<script>
+const $=i=>document.getElementById(i),m1=2610/16384,m2=2523/32,c1=3424/4096,c2=2413/128,c3=2392/128;
+const lev=c=>(c-64)/876,pq=c=>{const e=lev(c)**(1/m2);return 1e4*(Math.max(e-c1,0)/(c2-c3*e))**(1/m1)},sdr=c=>100*lev(c)**2.4;
+const nit=v=>v>=100?Math.round(v).toLocaleString('en-US'):v>=1?v.toFixed(1):v>=.01?v.toFixed(2):v>1e-9?'< 0.01':'0';
+const svg=$('plot'),lo=-2,hi=4;let W,H,L,R,T,B,X,Y;
+function draw(){
+ W=Math.max(300,svg.clientWidth);H=W<600?300:380;L=58;R=W<600?14:28;T=26;B=44;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ X=c=>L+(c-64)/876*(W-L-R);Y=v=>T+(hi-Math.log10(Math.max(v,10**lo)))/(hi-lo)*(H-T-B);
+ let g='';
+ for(let k=lo;k<=hi;k++){const y=Y(10**k);g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#2f2a34"/><text x="${L-10}" y="${y+4}" text-anchor="end">${(10**k).toLocaleString('en-US')}</text>`}
+ for(const c of W<600?[64,502,940]:[64,283,502,721,940])g+=`<text x="${X(c)}" y="${H-22}" text-anchor="${c==64?'start':c==940?'end':'middle'}">${c}</text>`;
+ g+=`<text x="0" y="12">Nits, logarithmic</text><text x="${(L+W-R)/2}" y="${H-3}" text-anchor="middle">10-bit code value</text>`;
+ const line=f=>{let p='';for(let c=64;c<=940;c+=2){const v=f(c);if(v>=10**lo)p+=(p?'L':'M')+X(c).toFixed(1)+' '+Y(v).toFixed(1)}return p};
+ g+=`<path d="${line(sdr)}" fill="none" stroke="#4c9be0" stroke-width="2" stroke-linecap="round"/><path d="${line(pq)}" fill="none" stroke="#e8495f" stroke-width="2" stroke-linecap="round"/>`;
+ g+='<line id="cx" stroke="#8d838e"/><circle id="ds" r="5" fill="#4c9be0" stroke="#16141a" stroke-width="2"/><circle id="dp" r="5" fill="#e8495f" stroke="#16141a" stroke-width="2"/>';
+ g+=`<text class="name" x="${X(690)}" y="${Y(pq(690))-16}" text-anchor="end">HDR10, up to 10,000</text><text class="name" x="${X(938)}" y="${Y(100)+36}" text-anchor="end">SDR, up to 100</text>`;
+ svg.innerHTML=g;move()}
+function move(){
+ const c=+$('code').value,x=X(c),p=pq(c),s=sdr(c),l=$('cx');
+ l.setAttribute('x1',x);l.setAttribute('x2',x);l.setAttribute('y1',T);l.setAttribute('y2',H-B);
+ for(const[i,v]of[['dp',p],['ds',s]]){$(i).setAttribute('cx',x);$(i).setAttribute('cy',Y(v))}
+ $('rc').textContent=c;$('rp').innerHTML=nit(p)+' <small>nits</small>';$('rs').innerHTML=nit(s)+' <small>nits</small>';
+ $('code').setAttribute('aria-valuetext',`code ${c}: HDR10 ${nit(p)} nits, SDR ${nit(s)} nits`)}
+svg.addEventListener('pointermove',e=>{const b=svg.getBoundingClientRect(),c=Math.round(64+((e.clientX-b.left)*W/b.width-L)/(W-L-R)*876);$('code').value=Math.min(940,Math.max(64,c));move()});
+$('code').addEventListener('input',move);
+$('rows').innerHTML=[64,176,283,392,502,612,721,830,940].map(c=>`<tr><td>${c}</td><td>${nit(pq(c))} nits</td><td>${nit(sdr(c))} nits</td></tr>`).join('');
+draw();new ResizeObserver(draw).observe(svg.parentNode);
+const plan=[
+ [[1,3,2],'HDR10 goes to the HDR Engine. If this PC cannot show HDR, mpv converts the picture for a normal display.'],
+ [[1,0,2],'Profile 5 uses its own colour format, so the HDR Engine takes it. mpv is the fallback.'],
+ [[1,3,2],'Profile 8 has a single video layer, and the HDR Engine plays it directly. If it cannot, mpv is next.'],
+ [[1,2,3],'A normal H.264 film starts in the HDR Engine too, with the System Engine and mpv behind it.'],
+ [[0,2,1],'For formats outside that list, mpv goes first.']];
+const engs=[...document.querySelectorAll('.eng')];
+function route(n){plan[n][0].forEach((o,i)=>{engs[i].classList.toggle('on',o==1);engs[i].querySelector('output').textContent=['Not used','Starts first','Second','Third'][o]});$('why').textContent=plan[n][1]}
+document.querySelectorAll('[name=k]').forEach(r=>{r.addEventListener('change',()=>route(+r.value));if(r.checked)route(+r.value)});
+</script></body></html>
