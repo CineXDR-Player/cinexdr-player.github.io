@@ -43,6 +43,10 @@
 .eng.on output{color:var(--ink);font-weight:600}
 .why{margin-top:24px;min-height:3.2em}
 .spec th{width:210px}
+kbd{display:inline-block;min-width:28px;padding:1px 8px;border:1px solid #433b47;border-radius:6px;background:var(--raised);color:var(--ink);font:600 .92rem/1.6 var(--text);text-align:center}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 40px;margin:24px 0 0;padding:0;list-style:none}
+.keys li{display:flex;gap:16px;align-items:baseline;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.keys span{white-space:nowrap}
 .shot{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .two{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:center}
 .two .lead{margin:16px 0 20px}
@@ -78,9 +82,9 @@
 <div class="node"><h3>Source</h3><p>A file, a link, a media server or a network folder</p></div><div class="wire"></div>
 <div class="node"><h3>Inspect</h3><p>Container, codec, HDR metadata, audio tracks, and what this PC can decode</p></div><div class="wire"></div>
 <div class="engs">
-<div class="eng"><h3>CineXDR HDR Engine</h3><p>Dolby Vision with the Dolby extension from the Microsoft Store, HDR and SDR</p><output></output></div>
-<div class="eng"><h3>CineXDR System Engine</h3><p>Uses the video support of Windows</p><output></output></div>
-<div class="eng"><h3>mpv</h3><p>Plays most formats, also on the CPU</p><output></output></div></div><div class="wire"></div>
+<div class="eng"><h3>CineXDR HDR Engine</h3><p>HDR and SDR. Dolby Vision through <a href="https://apps.microsoft.com/detail/9PLTG1LWPHLF">Dolby Vision Extensions</a> from the Microsoft Store.</p><output></output></div>
+<div class="eng"><h3>mpv</h3><p>Plays most formats, also on the CPU</p><output></output></div>
+<div class="eng"><h3>CineXDR System Engine</h3><p>Uses the video support of Windows</p><output></output></div></div><div class="wire"></div>
 <div class="node"><h3>Output</h3><p>Your display, speakers, headphones or receiver</p></div>
 </div>
 <p class="why" id="why" aria-live="polite"></p>
@@ -93,6 +97,7 @@
 <tr><th scope="row">HDR output</th><td>HDR10 on displays and PCs that support it. Without HDR support, the picture is converted for a normal display.</td></tr>
 <tr><th scope="row">Dolby Vision</th><td>Through <a href="https://apps.microsoft.com/detail/9PLTG1LWPHLF">Dolby Vision Extensions</a> from the Microsoft Store, on a PC and display that support it. The extension is not part of CineXDR Player. Without it, the video still plays, as HDR or normal video.</td></tr>
 <tr><th scope="row">Audio output</th><td>Decoded PCM, or Dolby Atmos objects to Windows spatial sound. Beta: HDMI passthrough to a receiver.</td></tr>
+<tr><th scope="row">Subtitles</th><td>Text subtitles inside the video, or an SRT or VTT file. You choose the size, position, font, colour and background.</td></tr>
 <tr><th scope="row">Media servers</th><td>Jellyfin. Beta: Emby, Plex, DLNA.</td></tr>
 <tr><th scope="row">Network folders</th><td>WebDAV. Beta: SMB, FTP, SFTP.</td></tr>
 <tr><th scope="row">Remote control</th><td>A phone or tablet in its browser, or the CineXDR Android app. Local network only, and off until you turn it on.</td></tr>
@@ -100,6 +105,12 @@
 <tr><th scope="row">Needs</th><td>64-bit Windows 11. For HEVC through Windows: <a href="https://apps.microsoft.com/detail/9NMZLZ57R3T7">HEVC Video Extensions</a> from the Microsoft Store, unless your PC already has it.</td></tr>
 </tbody></table>
 <p style="margin-top:20px;color:var(--soft)">Beta means it has had less testing.</p>
+</div></section>
+
+<section id="keys"><div class="wrap">
+<h2>Keyboard</h2>
+<p class="lead" style="margin-top:14px">While a video is open. Most keys are the ones you may know from VLC.</p>
+<ul class="keys"><li>Play or pause<span><kbd>Space</kbd></span></li><li>Stop<span><kbd>S</kbd></span></li><li>Full screen<span><kbd>F</kbd></span></li><li>Next subtitles, or off<span><kbd>V</kbd></span></li><li>Next audio track<span><kbd>B</kbd></span></li><li>Mute<span><kbd>M</kbd></span></li><li>Volume<span><kbd>&uarr;</kbd> <kbd>&darr;</kbd></span></li><li>10 seconds back or forward<span><kbd>&larr;</kbd> <kbd>&rarr;</kbd></span></li><li>3 seconds<span><kbd>Shift</kbd> <kbd>&larr;</kbd> <kbd>&rarr;</kbd></span></li><li>1 minute<span><kbd>Ctrl</kbd> <kbd>&larr;</kbd> <kbd>&rarr;</kbd></span></li><li>Slower or faster<span><kbd>[</kbd> <kbd>]</kbd></span></li><li>Picture shape<span><kbd>A</kbd></span></li></ul>
 </div></section>
 
 <section><div class="wrap two">
@@ -137,11 +148,11 @@ $('code').addEventListener('input',move);
 $('rows').innerHTML=[64,176,283,392,502,612,721,830,940].map(c=>`<tr><td>${c}</td><td>${nit(pq(c))} nits</td><td>${nit(sdr(c))} nits</td></tr>`).join('');
 draw();new ResizeObserver(draw).observe(svg.parentNode);
 const plan=[
- [[1,3,2],'HDR10 goes to the HDR Engine. If this PC cannot show HDR, mpv converts the picture for a normal display.'],
- [[1,0,2],'Profile 5 uses its own colour format, so the HDR Engine takes it. mpv is the fallback.'],
- [[1,3,2],'Profile 8 has a single video layer, and the HDR Engine plays it directly. If it cannot, mpv is next.'],
- [[1,2,3],'A normal H.264 film starts in the HDR Engine too, with the System Engine and mpv behind it.'],
- [[0,2,1],'For formats outside that list, mpv goes first.']];
+ [[1,2,3],'HDR10 goes to the HDR Engine. If this PC cannot show HDR, mpv converts the picture for a normal display.'],
+ [[1,2,0],'Profile 5 uses its own colour format, so the HDR Engine takes it. mpv is the fallback.'],
+ [[1,2,3],'Profile 8 has a single video layer, and the HDR Engine plays it directly. If it cannot, mpv is next.'],
+ [[1,3,2],'A normal H.264 film starts in the HDR Engine too, with the System Engine and mpv behind it.'],
+ [[0,1,2],'For formats outside that list, mpv goes first.']];
 const engs=[...document.querySelectorAll('.eng')];
 function route(n){plan[n][0].forEach((o,i)=>{engs[i].classList.toggle('on',o==1);engs[i].querySelector('output').textContent=['Not used','Starts first','Second','Third'][o]});$('why').textContent=plan[n][1]}
 document.querySelectorAll('[name=k]').forEach(r=>{r.addEventListener('change',()=>route(+r.value));if(r.checked)route(+r.value)});
